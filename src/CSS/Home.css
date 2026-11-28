@@ -1,0 +1,219 @@
+
+/* Main Home Page */
+.home-page {
+    width: 100%;
+    min-height: 70vh;
+}
+
+/* Hero Section */
+.home-container {
+    width: 100%;
+    min-height: 430px;
+    padding: 60px 7%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #eef2ff,
+        #f5f3ff
+    );
+
+    text-align: center;
+}
+
+/* Home Content */
+.home-content {
+    max-width: 750px;
+}
+
+.home-content h1 {
+    font-size: 45px;
+    color: #172554;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.home-content h1 span {
+    color: #7c3aed;
+}
+
+.home-content p {
+    color: #64748b;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Home Buttons */
+.home-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.home-buttons a {
+    padding: 13px 28px;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+/* Login Button */
+.home-login-btn {
+    background-color: #7c3aed;
+    color: #ffffff;
+}
+
+.home-login-btn:hover {
+    background-color: #6d28d9;
+    transform: translateY(-3px);
+}
+
+/* Register Button */
+.home-register-btn {
+    background-color: #ffffff;
+    color: #7c3aed;
+    border: 1px solid #7c3aed;
+}
+
+.home-register-btn:hover {
+    background-color: #7c3aed;
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* Features Section */
+.home-features {
+    padding: 60px 7%;
+    text-align: center;
+}
+
+.home-features h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 35px;
+}
+
+/* Features Container */
+.features-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* Feature Card */
+.feature-card {
+    padding: 30px 22px;
+    background-color: #ffffff;
+
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-card h3 {
+    font-size: 19px;
+    color: #7c3aed;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #64748b;
+}
+
+
+/* ========================= */
+/* Tablet Responsive Design  */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+    .home-container {
+        min-height: 380px;
+        padding: 50px 5%;
+    }
+
+    .home-content h1 {
+        font-size: 36px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+    }
+
+    .home-features {
+        padding: 45px 5%;
+    }
+
+    .features-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+}
+
+
+/* ========================= */
+/* Mobile Responsive Design  */
+/* ========================= */
+
+@media (max-width: 480px) {
+
+    .home-container {
+        min-height: 350px;
+        padding: 40px 5%;
+    }
+
+    .home-content h1 {
+        font-size: 29px;
+    }
+
+    .home-content p {
+        font-size: 14px;
+    }
+
+    .home-buttons {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .home-buttons a {
+        width: 100%;
+        max-width: 230px;
+        text-align: center;
+    }
+
+    .home-features {
+        padding: 35px 5%;
+    }
+
+    .home-features h2 {
+        font-size: 25px;
+        margin-bottom: 25px;
+    }
+
+    .features-container {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .feature-card {
+        padding: 25px 18px;
+    }
+
+}
