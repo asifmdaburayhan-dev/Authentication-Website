@@ -13,7 +13,7 @@ const Home = () => {
         <div className="home-content">
 
           <h1>
-            Welcome to <span>AuthWebsite</span>
+            Welcome to <span>React Project</span>
           </h1>
 
           <p>

@@ -11,7 +11,7 @@ const Footer = () => {
 
         {/* Website Information */}
         <div className="footer-about">
-          <h2>Auth<span>Website</span></h2>
+          <h2>Rayhan<span>Asif</span></h2>
 
           <p>
             A simple and secure way to manage your

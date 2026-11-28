@@ -2,6 +2,7 @@
 import React from 'react'
 import { useNavigate } from 'react-router'
 import '../CSS/UserProfile.css'
+import Logo from '../assets/Logo.png'
 
 const UserProfile = () => {
 
@@ -10,8 +11,8 @@ const UserProfile = () => {
   // Demo User Information
   const user = {
     name: 'Md Abu Rayhan Asif',
-    email: 'rayhan@example.com',
-    phone: '+880 1XXXXXXXXX',
+    email: 'rayhan10@gmail.com',
+    phone: '+880 1731471431',
     role: 'Regular User',
     status: 'Active',
     joined: 'November 2026'
@@ -38,7 +39,7 @@ const UserProfile = () => {
 
           {/* Profile Image */}
           <div className="profile-image">
-            <span>RA</span>
+            <img src={Logo} alt="" className='logophoto' />
           </div>
 
           <h2>{user.name}</h2>

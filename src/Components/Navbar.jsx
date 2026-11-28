@@ -9,7 +9,7 @@ const Navbar = () => {
 
       {/* Website Logo */}
       <div className="navbar-logo">
-        <h2>Auth<span>Website</span></h2>
+        <h2>Rayhan<span>Asif</span></h2>
       </div>
 
       {/* Navigation Links */}
